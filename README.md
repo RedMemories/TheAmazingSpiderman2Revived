@@ -24,6 +24,7 @@ Once it was running, I gave it the treatment it deserves on a modern phone:
 [![Rooftop](screenshots/rooftop.png)](screenshots/rooftop.png)
 
 All the suits are unlocked from the start: Iron Spider, Scarlet Spider, Superior, Symbiote, Ultimate Comics, Future Foundation and End of the World. If you'd rather earn them, choose "Reset game progress" in the options: the game starts over and the suits have to be unlocked again, like in the original.
+add suits like brand new day tobey maguire and classic suits
 
 I also cleaned up everything that was left over from Gameloft's online stuff. The game is now fully offline, with no ads and no tracking, and it doesn't ask for any permission. The buttons that sent you to services that don't exist anymore (Gameloft Connect and LIVE, Google Play Games, friends and online events, sharing, support pages) are gone. The old downloader and the Google Play license check, which can't work anymore, are gone too: the game data is packed inside the APK, so there's nothing to download separately.
 
