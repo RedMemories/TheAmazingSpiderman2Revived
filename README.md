@@ -31,6 +31,16 @@ The game has its own built-in controller support. I couldn't test it with a mode
 
 [![Pause menu](screenshots/pause-map.png)](screenshots/pause-map.png)
 
+## Mods and extras
+
+Tap the **REVIVED** logo on the main menu to open the Revived settings:
+
+- **Mods:** add suit skins and other mods from your phone, with a ZIP or a picture. There is also an extra suit in the shop, made to be reskinned without replacing another one. Here is the [mod guide](MODS.md)
+- **Your story:** play any chapter again or go straight to its boss, export and import your saved game, or unlock almost everything at once
+- **Look:** night, fog, moving clouds, colors, motion blur and more
+
+The suit you wear also shows up in cutscenes now.
+
 ## Install
 
 1. Download the APK from **Releases**
